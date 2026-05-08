@@ -1,0 +1,9 @@
+.red-title{
+    color: red;
+}
+h1{
+    transition: all 0.3s ease;
+}
+.hidden{
+    display: none;
+}
